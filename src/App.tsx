@@ -14,6 +14,7 @@ import Participate from '@/pages/Participate';
 import Contact from '@/pages/Contact';
 import CVPage from './pages/CVPage.tsx'
 import ProjectsPage from '@/pages/ProjectsPage';
+import CoursePage from '@/pages/CoursePage';
 import { RouteMeta } from '@/lib/routeMeta';
 
 export default function App() {
@@ -29,6 +30,7 @@ export default function App() {
       <Route path="/contact" element={<Contact />} />
       <Route path="/cv" element={<CVPage />} />
       <Route path="/projects" element={<ProjectsPage />} />
+      <Route path="/course" element={<CoursePage />} />
     </Routes>
     </>
   );

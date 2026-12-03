@@ -116,6 +116,25 @@ export default function Index() {
         </div>
       </section>
 
+      {/* Course Section */}
+      <section className="py-20 bg-[#0a2a3a] border-b border-white/10">
+        <div className="max-w-4xl mx-auto px-6 text-center">
+          <h2 className="text-2xl md:text-3xl font-semibold text-white mb-4">
+            Philosophers in the Verse
+          </h2>
+          <p className="text-white/70 mb-8 max-w-xl mx-auto">
+            A philosophy course for people who would rather argue in a hangar than a lecture hall.
+          </p>
+          <Link
+            to="/course"
+            className="inline-flex items-center gap-2 px-8 py-3 border-2 border-[#7DD3E8] text-[#7DD3E8] font-medium rounded-full hover:bg-[#7DD3E8] hover:text-[#0a2a3a] transition-all duration-300">
+
+            See the course
+            <ArrowRight size={18} />
+          </Link>
+        </div>
+      </section>
+
       {/* CTA Section */}
       <section data-ev-id="ev_0e164ea3b6" className="py-20 bg-[#0a2a3a]">
         <div data-ev-id="ev_05fd112db7" className="max-w-4xl mx-auto px-6 text-center">

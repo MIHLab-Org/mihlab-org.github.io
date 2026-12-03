@@ -27,6 +27,11 @@ export const ROUTE_META: Record<string, { title: string; description: string }> 
     description:
       'Why, what and how for each MIHLab project: the Experience Machine, the multiplayer Quest, the Elite Dangerous plugin, RealityCraft, Philosophers in the Verse and Tolle Lege.',
   },
+  '/course': {
+    title: 'Philosophers in the Verse: a philosophy course in Star Citizen | MIHLab',
+    description:
+      'A weekly philosophy course: read one claim from a public-domain classic, then test it live with a small crew inside Star Citizen. Join on Patreon.',
+  },
   '/research': {
     title: 'Research | MIHLab',
     description:
