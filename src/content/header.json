@@ -8,9 +8,7 @@
     "to-item": "/",
     "alt-mihlab-org": "MIHLab.org"
   },
-  "images": {
-    "logo": "/mihlab-logo-transparent.svg"
-  },
+  "images": {},
   "data": {
     "navLinks": [
       {
