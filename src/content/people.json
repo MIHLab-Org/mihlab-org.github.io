@@ -1,0 +1,70 @@
+{
+  "_page": {
+    "title": "People",
+    "route": "/people",
+    "file": "src/pages/People.tsx"
+  },
+  "text": {
+    "people": "People",
+    "artists-academics-and-creative-types-united": "Artists, academics, and creative types united by curiosity about art and ethics",
+    "our-team": "Our Team",
+    "view-cv": "View CV",
+    "we-collaborate-with": "We Collaborate With",
+    "our-interdisciplinary-approach-brings-together-d": "Our interdisciplinary approach brings together diverse perspectives",
+    "interested-in-joining-our-team": "Interested in joining our team?",
+    "href-participate": "/participate",
+    "learn-about-opportunities": "Learn about opportunities"
+  },
+  "images": {
+    "soldiersImage": "asset:assets/uploads/soldiers-horizon.jpg"
+  },
+  "data": {
+    "teamMembers": [
+      {
+        "name": "Montaque Reynolds",
+        "role": "Visiting Assistant Professor of Philosophy, Stetson University",
+        "bio": "A visiting professor of philosophy at Stetson University, Monty leverages AI and interactive storytelling to enhance human reasoning, ethical decision-making, and overall flourishing—particularly for at diverse populations. He also leads a small team developing interactive philosophical simulations using massively multiplayer online game platforms.",
+        "interests": [
+          "Philosophy & AI",
+          "Interactive Narratives",
+          "Ethics Education",
+          "Human Flourishing"
+        ],
+        "email": "montaque@mihlab.org",
+        "cvPath": "/cv"
+      },
+      {
+        "name": "Stephen Snyder",
+        "role": "Fulbright Fellow · Visiting Assistant Professor, Bogazici University",
+        "bio": "Author of The End of Art Philosophy: Hegel, Nietzsche, and Danto. Examines how shifts in cultural value systems are reflected in the visual arts and metaphor, with a focus on the communicative dimensions of artistic practice.",
+        "interests": [
+          "Philosophy of Art",
+          "Social & Political Philosophy",
+          "Continental Philosophy",
+          "Art & Aesthetics"
+        ],
+        "email": "stephen@mihlab.org"
+      },
+      {
+        "name": "Owen Godwin",
+        "role": "Musician | Experimental Luthier",
+        "bio": "A musician and experimental luthier and synthesizer builder/engineer who specializes in building applications and instruments for a wide variety of musical productions.",
+        "interests": [
+          "Music Technology",
+          "Instrument Design",
+          "Synthesizer Engineering",
+          "Application Development"
+        ],
+        "email": "ekb123@uw.edu"
+      }
+    ],
+    "collaborators": [
+      "Philosophers",
+      "Game Designers",
+      "Musicians",
+      "Visual Artists",
+      "Writers",
+      "Educators"
+    ]
+  }
+}

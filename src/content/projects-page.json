@@ -1,0 +1,41 @@
+{
+  "_page": {
+    "title": "Projects page",
+    "route": "/projects",
+    "file": "src/pages/ProjectsPage.tsx"
+  },
+  "text": {
+    "draft-add": "Draft: add ",
+    "with": "With ",
+    "projects": "Projects",
+    "montaque": "Montaque ",
+    "reynolds": "Reynolds",
+    "things-i-am-building-have-built": "Things I am building, have built, or am part of.",
+    "aria-label-related-pages": "Related pages",
+    "href-cv": "/cv",
+    "curriculum-vitae": "Curriculum Vitae",
+    "href-people": "/people",
+    "people": "People",
+    "href-mailto-montaque-mihlab-org": "mailto:montaque@mihlab.org",
+    "email": "Email",
+    "aria-label-projects": "Projects",
+    "updated": "Updated "
+  },
+  "images": {},
+  "data": {
+    "WWH": [
+      {
+        "key": "why",
+        "label": "Why"
+      },
+      {
+        "key": "what",
+        "label": "What"
+      },
+      {
+        "key": "how",
+        "label": "How"
+      }
+    ]
+  }
+}

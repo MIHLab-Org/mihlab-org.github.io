@@ -1,0 +1,36 @@
+{
+  "_page": {
+    "title": "Header (every page)",
+    "route": "",
+    "file": "src/components/Header.tsx"
+  },
+  "text": {
+    "to-item": "/",
+    "alt-mihlab-org": "MIHLab.org"
+  },
+  "images": {},
+  "data": {
+    "navLinks": [
+      {
+        "name": "PEOPLE",
+        "path": "/people"
+      },
+      {
+        "name": "RESEARCH",
+        "path": "/research"
+      },
+      {
+        "name": "THE EXPERIENCE",
+        "path": "/media"
+      },
+      {
+        "name": "PARTICIPATE",
+        "path": "/participate"
+      },
+      {
+        "name": "CONTACT",
+        "path": "/contact"
+      }
+    ]
+  }
+}

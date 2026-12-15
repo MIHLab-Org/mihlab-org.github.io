@@ -7,56 +7,18 @@
    ============================================================ */
 import { useEffect } from 'react';
 import { useLocation } from 'react-router';
+import _C from '@/content/seo.json';
+import { hydrate, img } from '@/lib/content';
+const C: any = _C;
+const T: Record<string, string> = C.text;
+const ICONS: Record<string, any> = {  };
+
+
 
 export const SITE = 'https://mihlab.org';
-const DEFAULT_TITLE = 'MIHLab | The Moral Imagination and Hope Laboratory';
+const DEFAULT_TITLE = hydrate(C.data.DEFAULT_TITLE, ICONS);
 
-export const ROUTE_META: Record<string, { title: string; description: string }> = {
-  '/': {
-    title: DEFAULT_TITLE,
-    description:
-      'A philosophical laboratory that invites the public into virtual worlds to explore questions of ethics, identity and meaning, through games, music and visual art.',
-  },
-  '/media': {
-    title: 'Play the Experience Machine and explore our projects | MIHLab',
-    description:
-      'Play the Experience Machine, a free philosophy game in your browser, and explore MIHLab projects: the multiplayer Quest, RealityCraft, Philosophers in the Verse, Tolle Lege and more.',
-  },
-  '/projects': {
-    title: 'Projects | MIHLab',
-    description:
-      'Why, what and how for each MIHLab project: the Experience Machine, the multiplayer Quest, the Elite Dangerous plugin, RealityCraft, Philosophers in the Verse and Tolle Lege.',
-  },
-  '/course': {
-    title: 'Philosophers in the Verse: a philosophy course in Star Citizen | MIHLab',
-    description:
-      'A weekly philosophy course: read one claim from a public-domain classic, then test it live with a small crew inside Star Citizen. Join on Patreon.',
-  },
-  '/research': {
-    title: 'Research | MIHLab',
-    description:
-      'How art, games and music shape moral understanding: ethical reflection in art, interactive ethics, music and moral identity, and aesthetic sentimentalism.',
-  },
-  '/people': {
-    title: 'People | MIHLab',
-    description:
-      'The philosophers, artists and collaborators behind MIHLab, led by Montaque Reynolds, Visiting Assistant Professor of Philosophy at Stetson University.',
-  },
-  '/participate': {
-    title: 'Participate | MIHLab',
-    description:
-      'Join MIHLab as a graduate researcher, postdoctoral researcher, research collaborator or study participant.',
-  },
-  '/contact': {
-    title: 'Contact | MIHLab',
-    description: 'Get in touch with MIHLab by email at montaque@mihlab.org or join the community on Discord.',
-  },
-  '/cv': {
-    title: 'Montaque Reynolds, PhD: CV | MIHLab',
-    description:
-      'Curriculum vitae of Montaque Reynolds, PhD (Saint Louis University), Visiting Assistant Professor of Philosophy at Stetson University.',
-  },
-};
+export const ROUTE_META: Record<string, { title: string; description: string }> = hydrate(C.data.ROUTE_META, ICONS);
 
 function setMeta(attr: 'name' | 'property', key: string, value: string) {
   let el = document.head.querySelector<HTMLMetaElement>(`meta[${attr}="${key}"]`);

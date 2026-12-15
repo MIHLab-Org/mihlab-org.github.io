@@ -1,6 +1,13 @@
 import { Layout } from '@/components/Layout';
 import { User, ExternalLink, Mail, ArrowRight } from 'lucide-react';
-import soldiersImage from '@/assets/uploads/soldiers-horizon.jpg';
+
+import _C from '@/content/people.json';
+import { hydrate, img } from '@/lib/content';
+const C: any = _C;
+const T: Record<string, string> = C.text;
+const ICONS: Record<string, any> = { User, ExternalLink, Mail, ArrowRight };
+const soldiersImage = img(C.images.soldiersImage);
+
 
 type TeamMember = {
   name: string;
@@ -12,38 +19,10 @@ type TeamMember = {
   cvPath?: string;
 };
 
-const teamMembers: TeamMember[] = [
-{
-  name: "Montaque Reynolds",
-  role: "Visiting Assistant Professor of Philosophy, Stetson University",
-  bio: "A visiting professor of philosophy at Stetson University, Monty leverages AI and interactive storytelling to enhance human reasoning, ethical decision-making, and overall flourishing—particularly for at diverse populations. He also leads a small team developing interactive philosophical simulations using massively multiplayer online game platforms.",
-  interests: ["Philosophy & AI", "Interactive Narratives", "Ethics Education", "Human Flourishing"],
-  email: "montaque@mihlab.org",
-  cvPath: "/cv"
-},
-{
-  name: "Stephen Snyder",
-  role: "Fulbright Fellow · Visiting Assistant Professor, Bogazici University",
-  bio: "Author of The End of Art Philosophy: Hegel, Nietzsche, and Danto. Examines how shifts in cultural value systems are reflected in the visual arts and metaphor, with a focus on the communicative dimensions of artistic practice.",
-  interests: ["Philosophy of Art", "Social & Political Philosophy", "Continental Philosophy", "Art & Aesthetics"],
-  email: "stephen@mihlab.org"
-},
-{
-  name: "Owen Godwin",
-  role: "Musician | Experimental Luthier",
-  bio: "A musician and experimental luthier and synthesizer builder/engineer who specializes in building applications and instruments for a wide variety of musical productions.",
-  interests: ["Music Technology", "Instrument Design", "Synthesizer Engineering", "Application Development"],
-  email: "ekb123@uw.edu"
-}];
+const teamMembers: TeamMember[] = hydrate(C.data.teamMembers, ICONS);
 
 
-const collaborators = [
-"Philosophers",
-"Game Designers",
-"Musicians",
-"Visual Artists",
-"Writers",
-"Educators"];
+const collaborators = hydrate(C.data.collaborators, ICONS);
 
 
 export default function People() {
@@ -58,21 +37,15 @@ export default function People() {
         <div data-ev-id="ev_172f47095c" className="absolute inset-0 bg-gradient-to-b from-[#0a2a3a]/80 via-[#0a2a3a]/70 to-[#1a3a47]/90" />
 
         <div data-ev-id="ev_1b3967aa6e" className="relative z-10 max-w-4xl mx-auto px-6 text-center">
-          <h1 data-ev-id="ev_cad5cbee65" className="text-4xl md:text-5xl font-semibold text-white mb-6">
-            People
-          </h1>
-          <p data-ev-id="ev_02e2409776" className="text-xl text-[#7DD3E8] max-w-2xl mx-auto">
-            Artists, academics, and creative types united by curiosity about art and ethics
-          </p>
+          <h1 data-ev-id="ev_cad5cbee65" className="text-4xl md:text-5xl font-semibold text-white mb-6">{T["people"]}</h1>
+          <p data-ev-id="ev_02e2409776" className="text-xl text-[#7DD3E8] max-w-2xl mx-auto">{T["artists-academics-and-creative-types-united"]}</p>
         </div>
       </section>
 
       {/* Team Members */}
       <section data-ev-id="ev_a9872e53f6" className="py-20 bg-gradient-to-b from-[#1a3a47] to-[#0a2a3a]">
         <div data-ev-id="ev_94b90b9bbd" className="max-w-6xl mx-auto px-6">
-          <h2 data-ev-id="ev_898097020e" className="text-2xl md:text-3xl font-semibold text-white text-center mb-12">
-            Our Team
-          </h2>
+          <h2 data-ev-id="ev_898097020e" className="text-2xl md:text-3xl font-semibold text-white text-center mb-12">{T["our-team"]}</h2>
 
           <div data-ev-id="ev_ed0f3b66f0" className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {teamMembers.map((member, index) =>
@@ -124,9 +97,7 @@ export default function People() {
                         </a>
                     }
                       {member.cvPath &&
-                    <span className="inline-flex items-center gap-1 text-xs font-medium text-[#7DD3E8]/70 group-hover:text-[#7DD3E8] transition-colors">
-                          View CV
-                          <ArrowRight size={12} />
+                    <span className="inline-flex items-center gap-1 text-xs font-medium text-[#7DD3E8]/70 group-hover:text-[#7DD3E8] transition-colors">{T["view-cv"]}<ArrowRight size={12} />
                         </span>
                     }
                     </div>
@@ -141,12 +112,8 @@ export default function People() {
       {/* Collaborators */}
       <section data-ev-id="ev_7e48f4e545" className="py-20 bg-[#0a2a3a]">
         <div data-ev-id="ev_628228662d" className="max-w-4xl mx-auto px-6 text-center">
-          <h2 data-ev-id="ev_f7dc234713" className="text-2xl md:text-3xl font-semibold text-white mb-6">
-            We Collaborate With
-          </h2>
-          <p data-ev-id="ev_eabe16fc95" className="text-white/70 mb-10 max-w-xl mx-auto">
-            Our interdisciplinary approach brings together diverse perspectives
-          </p>
+          <h2 data-ev-id="ev_f7dc234713" className="text-2xl md:text-3xl font-semibold text-white mb-6">{T["we-collaborate-with"]}</h2>
+          <p data-ev-id="ev_eabe16fc95" className="text-white/70 mb-10 max-w-xl mx-auto">{T["our-interdisciplinary-approach-brings-together-d"]}</p>
 
           <div data-ev-id="ev_2160ff15c1" className="flex flex-wrap justify-center gap-4">
             {collaborators.map((collab, index) =>
@@ -164,15 +131,10 @@ export default function People() {
       {/* Join CTA */}
       <section data-ev-id="ev_d56df90278" className="py-16 bg-gradient-to-b from-[#0a2a3a] to-[#1a3a47]">
         <div data-ev-id="ev_bec23bb7d0" className="max-w-4xl mx-auto px-6 text-center">
-          <h2 data-ev-id="ev_d3416717ec" className="text-xl md:text-2xl font-semibold text-white mb-4">
-            Interested in joining our team?
-          </h2>
+          <h2 data-ev-id="ev_d3416717ec" className="text-xl md:text-2xl font-semibold text-white mb-4">{T["interested-in-joining-our-team"]}</h2>
           <a data-ev-id="ev_589370feee"
-          href="/participate"
-          className="inline-flex items-center gap-2 text-[#7DD3E8] font-medium hover:underline">
-
-            Learn about opportunities
-            <ExternalLink size={16} />
+          href={T["href-participate"]}
+          className="inline-flex items-center gap-2 text-[#7DD3E8] font-medium hover:underline">{T["learn-about-opportunities"]}<ExternalLink size={16} />
           </a>
         </div>
       </section>

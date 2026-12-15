@@ -1,0 +1,81 @@
+{
+  "_page": {
+    "title": "Research",
+    "route": "/research",
+    "file": "src/pages/Research.tsx"
+  },
+  "text": {
+    "research": "Research",
+    "modeling-moral-attachments-in-art-exploring": "Modeling Moral Attachments in Art — exploring how creative works shape our ethical understanding",
+    "research-areas": "Research Areas",
+    "key-topics": "Key Topics:",
+    "selected-publications": "Selected Publications"
+  },
+  "images": {
+    "fleetImage": "asset:assets/uploads/fleet-ringed-planet.jpg"
+  },
+  "data": {
+    "researchAreas": [
+      {
+        "icon": "icon:Sparkles",
+        "title": "Ethical Reflection in Art",
+        "description": "Art's capacity to ignite ethical reflection on our deepest bonds—family, friendship, love—and the meaningful paths toward union with God.",
+        "topics": [
+          "Moral narratives in literature",
+          "Visual art and ethical contemplation",
+          "Religious imagery and moral development"
+        ]
+      },
+      {
+        "icon": "icon:Gamepad2",
+        "title": "Interactive Ethics",
+        "description": "How video games create moral dilemmas that force players to confront their values in ways traditional philosophy cannot.",
+        "topics": [
+          "Moral choices in RPGs",
+          "Player agency and ethical responsibility",
+          "Virtual consequences and real emotions"
+        ]
+      },
+      {
+        "icon": "icon:Music",
+        "title": "Music & Moral Identity",
+        "description": "How artists use narrative to help listeners process emotions and imagine ethical commitments.",
+        "topics": [
+          "Lyrics as moral philosophy",
+          "Musical narratives and identity",
+          "Emotional resonance and values"
+        ]
+      },
+      {
+        "icon": "icon:Palette",
+        "title": "Aesthetic Sentimentalism",
+        "description": "Bridging aesthetics and ethics to understand how beauty, emotion, and moral knowledge intertwine in popular art forms.",
+        "topics": [
+          "Beauty and moral truth",
+          "Emotional response to art",
+          "Pop culture and ethics"
+        ]
+      }
+    ],
+    "publications": [
+      {
+        "title": "The Moral Weight of Virtual Choices",
+        "authors": "MIHLab Research Team",
+        "year": "2024",
+        "type": "Paper"
+      },
+      {
+        "title": "Music as Moral Philosophy: A Framework",
+        "authors": "MIHLab Research Team",
+        "year": "2023",
+        "type": "Paper"
+      },
+      {
+        "title": "Art, Identity, and Ethical Becoming",
+        "authors": "MIHLab Research Team",
+        "year": "2023",
+        "type": "Book Chapter"
+      }
+    ]
+  }
+}

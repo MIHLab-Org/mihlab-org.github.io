@@ -1,53 +1,18 @@
 import { Layout } from '@/components/Layout';
 import { Sparkles, Gamepad2, Music, Palette, BookOpen, FileText } from 'lucide-react';
-import fleetImage from '@/assets/uploads/fleet-ringed-planet.jpg';
 
-const researchAreas = [
-{
-  icon: Sparkles,
-  title: "Ethical Reflection in Art",
-  description: "Art's capacity to ignite ethical reflection on our deepest bonds—family, friendship, love—and the meaningful paths toward union with God.",
-  topics: ["Moral narratives in literature", "Visual art and ethical contemplation", "Religious imagery and moral development"]
-},
-{
-  icon: Gamepad2,
-  title: "Interactive Ethics",
-  description: "How video games create moral dilemmas that force players to confront their values in ways traditional philosophy cannot.",
-  topics: ["Moral choices in RPGs", "Player agency and ethical responsibility", "Virtual consequences and real emotions"]
-},
-{
-  icon: Music,
-  title: "Music & Moral Identity",
-  description: "How artists use narrative to help listeners process emotions and imagine ethical commitments.",
-  topics: ["Lyrics as moral philosophy", "Musical narratives and identity", "Emotional resonance and values"]
-},
-{
-  icon: Palette,
-  title: "Aesthetic Sentimentalism",
-  description: "Bridging aesthetics and ethics to understand how beauty, emotion, and moral knowledge intertwine in popular art forms.",
-  topics: ["Beauty and moral truth", "Emotional response to art", "Pop culture and ethics"]
-}];
+import _C from '@/content/research.json';
+import { hydrate, img } from '@/lib/content';
+const C: any = _C;
+const T: Record<string, string> = C.text;
+const ICONS: Record<string, any> = { Sparkles, Gamepad2, Music, Palette, BookOpen, FileText };
+const fleetImage = img(C.images.fleetImage);
 
 
-const publications = [
-{
-  title: "The Moral Weight of Virtual Choices",
-  authors: "MIHLab Research Team",
-  year: "2024",
-  type: "Paper"
-},
-{
-  title: "Music as Moral Philosophy: A Framework",
-  authors: "MIHLab Research Team",
-  year: "2023",
-  type: "Paper"
-},
-{
-  title: "Art, Identity, and Ethical Becoming",
-  authors: "MIHLab Research Team",
-  year: "2023",
-  type: "Book Chapter"
-}];
+const researchAreas = hydrate(C.data.researchAreas, ICONS);
+
+
+const publications = hydrate(C.data.publications, ICONS);
 
 
 export default function Research() {
@@ -62,21 +27,15 @@ export default function Research() {
         <div data-ev-id="ev_cdcb3294fa" className="absolute inset-0 bg-gradient-to-b from-[#0a2a3a]/80 via-[#0a2a3a]/70 to-[#1a3a47]/90" />
         
         <div data-ev-id="ev_06d2a23655" className="relative z-10 max-w-4xl mx-auto px-6 text-center">
-          <h1 data-ev-id="ev_25fab94ecb" className="text-4xl md:text-5xl font-semibold text-white mb-6">
-            Research
-          </h1>
-          <p data-ev-id="ev_d896bd0b14" className="text-xl text-[#7DD3E8] max-w-2xl mx-auto">
-            Modeling Moral Attachments in Art — exploring how creative works shape our ethical understanding
-          </p>
+          <h1 data-ev-id="ev_25fab94ecb" className="text-4xl md:text-5xl font-semibold text-white mb-6">{T["research"]}</h1>
+          <p data-ev-id="ev_d896bd0b14" className="text-xl text-[#7DD3E8] max-w-2xl mx-auto">{T["modeling-moral-attachments-in-art-exploring"]}</p>
         </div>
       </section>
 
       {/* Research Areas */}
       <section data-ev-id="ev_aa4bba921f" className="py-20 bg-gradient-to-b from-[#1a3a47] to-[#0a2a3a]">
         <div data-ev-id="ev_a3a3a842ab" className="max-w-7xl mx-auto px-6">
-          <h2 data-ev-id="ev_a4600d6bd7" className="text-2xl md:text-3xl font-semibold text-white text-center mb-12">
-            Research Areas
-          </h2>
+          <h2 data-ev-id="ev_a4600d6bd7" className="text-2xl md:text-3xl font-semibold text-white text-center mb-12">{T["research-areas"]}</h2>
           
           <div data-ev-id="ev_7af6181b97" className="grid grid-cols-1 md:grid-cols-2 gap-8">
             {researchAreas.map((area, index) =>
@@ -92,7 +51,7 @@ export default function Research() {
                   {area.description}
                 </p>
                 <div data-ev-id="ev_98f94865f2">
-                  <h4 data-ev-id="ev_27b970c2bc" className="text-sm font-semibold text-[#7DD3E8] mb-2">Key Topics:</h4>
+                  <h4 data-ev-id="ev_27b970c2bc" className="text-sm font-semibold text-[#7DD3E8] mb-2">{T["key-topics"]}</h4>
                   <ul data-ev-id="ev_dd7c02ce26" className="flex flex-col gap-2">
                     {area.topics.map((topic, i) =>
                   <li data-ev-id="ev_f7a9183c67" key={i} className="flex items-center gap-2 text-sm text-white/60">
@@ -113,9 +72,7 @@ export default function Research() {
         <div data-ev-id="ev_fbf1cf7687" className="max-w-4xl mx-auto px-6">
           <div data-ev-id="ev_697bef97fe" className="flex items-center justify-center gap-3 mb-12">
             <BookOpen className="w-8 h-8 text-[#7DD3E8]" />
-            <h2 data-ev-id="ev_6da8fcd2c9" className="text-2xl md:text-3xl font-semibold text-white">
-              Selected Publications
-            </h2>
+            <h2 data-ev-id="ev_6da8fcd2c9" className="text-2xl md:text-3xl font-semibold text-white">{T["selected-publications"]}</h2>
           </div>
           
           <div data-ev-id="ev_6334430ec0" className="flex flex-col gap-4">

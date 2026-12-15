@@ -1,0 +1,74 @@
+{
+  "_page": {
+    "title": "Participate",
+    "route": "/participate",
+    "file": "src/pages/Participate.tsx"
+  },
+  "text": {
+    "1": "1",
+    "2": "2",
+    "3": "3",
+    "participate": "Participate",
+    "we-are-always-looking-for-curious": "We are always looking for curious minds to join us in exploring how art shapes who we become",
+    "opportunities": "Opportunities",
+    "what-we-re-looking-for": "What we're looking for:",
+    "how-to-get-involved": "How to Get Involved",
+    "reach-out": "Reach Out",
+    "send-us-an-email-introducing-yourself": "Send us an email introducing yourself and your interests. Tell us why you're curious about the intersection of art and ethics.",
+    "share-your-work": "Share Your Work",
+    "include-any-relevant-work-projects-or": "Include any relevant work, projects, or ideas you've been exploring. We value diverse perspectives and creative approaches.",
+    "connect": "Connect",
+    "we-ll-schedule-a-conversation-to": "We'll schedule a conversation to discuss potential collaboration and how your interests align with our ongoing work.",
+    "ready-to-join": "Ready to Join?",
+    "we-d-love-to-hear-from": "We'd love to hear from you. Reach out and let's explore these questions together.",
+    "href-contact": "/contact",
+    "contact-us": "Contact Us"
+  },
+  "images": {
+    "stationEarth": "asset:assets/uploads/station-earth.jpg"
+  },
+  "data": {
+    "opportunities": [
+      {
+        "icon": "icon:GraduationCap",
+        "title": "Graduate Researchers",
+        "description": "Join us as a PhD student exploring the intersection of philosophy, art, and ethics.",
+        "requirements": [
+          "Background in philosophy, psychology, or related field",
+          "Interest in art, games, or music",
+          "Curiosity about moral psychology"
+        ]
+      },
+      {
+        "icon": "icon:Microscope",
+        "title": "Postdoctoral Researchers",
+        "description": "Contribute your expertise to our interdisciplinary research program.",
+        "requirements": [
+          "PhD in philosophy, psychology, or related discipline",
+          "Research experience in ethics or aesthetics",
+          "Publication record in relevant areas"
+        ]
+      },
+      {
+        "icon": "icon:Users",
+        "title": "Research Collaborators",
+        "description": "Partner with us on projects exploring art and moral imagination.",
+        "requirements": [
+          "Expertise in relevant creative or academic field",
+          "Shared interest in ethical questions in art",
+          "Willingness to engage in interdisciplinary work"
+        ]
+      },
+      {
+        "icon": "icon:Heart",
+        "title": "Research Participants",
+        "description": "Participate in our studies exploring how art shapes moral understanding.",
+        "requirements": [
+          "Interest in games, music, or visual art",
+          "Willingness to share your experiences",
+          "No academic background required"
+        ]
+      }
+    ]
+  }
+}
