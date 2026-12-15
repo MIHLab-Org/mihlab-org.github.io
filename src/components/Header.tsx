@@ -10,6 +10,8 @@ const ICONS: Record<string, any> = { Menu, X };
 
 
 const navLinks = hydrate(C.data.navLinks, ICONS);
+// Logo: editable in the MIHLab Hub (Header page → Images); falls back to the original file.
+const logo = img(C.images?.logo || "/mihlab-logo-transparent.svg");
 
 
 export function Header() {
@@ -22,7 +24,7 @@ export function Header() {
         <div data-ev-id="ev_cae15b3aff" className="flex items-center justify-between">
           {/* Logo */}
           <Link to={T["to-item"]} className="flex items-center gap-3">
-            <img src="/mihlab-logo-transparent.svg" alt={T["alt-mihlab-org"]} className="h-12" />
+            <img src={logo} alt={T["alt-mihlab-org"]} className="h-12" />
           </Link>
 
           {/* Desktop Navigation */}
