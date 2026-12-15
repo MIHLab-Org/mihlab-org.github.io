@@ -25,7 +25,7 @@
     "get-involved": "Get Involved"
   },
   "images": {
-    "heroSpaceStation": "asset:assets/uploads/mihlab-hero.jpg",
+    "heroSpaceStation": "/private/files/logo.jpg",
     "futuristicCity": "asset:assets/uploads/472496.jpg"
   },
   "data": {
