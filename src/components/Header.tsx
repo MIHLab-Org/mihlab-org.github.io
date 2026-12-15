@@ -1,13 +1,15 @@
 import { Link, useLocation } from 'react-router';
 import { Menu, X } from 'lucide-react';
 import { useState } from 'react';
+import _C from '@/content/header.json';
+import { hydrate, img } from '@/lib/content';
+const C: any = _C;
+const T: Record<string, string> = C.text;
+const ICONS: Record<string, any> = { Menu, X };
 
-const navLinks = [
-{ name: 'PEOPLE', path: '/people' },
-{ name: 'RESEARCH', path: '/research' },
-{ name: 'THE EXPERIENCE', path: '/media' },
-{ name: 'PARTICIPATE', path: '/participate' },
-{ name: 'CONTACT', path: '/contact' }];
+
+
+const navLinks = hydrate(C.data.navLinks, ICONS);
 
 
 export function Header() {
@@ -19,8 +21,8 @@ export function Header() {
       <div data-ev-id="ev_74fa3aea84" className="max-w-7xl mx-auto px-6 py-4">
         <div data-ev-id="ev_cae15b3aff" className="flex items-center justify-between">
           {/* Logo */}
-          <Link to="/" className="flex items-center gap-3">
-            <img src="/mihlab-logo-transparent.svg" alt="MIHLab.org" className="h-12" />
+          <Link to={T["to-item"]} className="flex items-center gap-3">
+            <img src="/mihlab-logo-transparent.svg" alt={T["alt-mihlab-org"]} className="h-12" />
           </Link>
 
           {/* Desktop Navigation */}

@@ -1,0 +1,41 @@
+{
+  "_page": {
+    "title": "Course",
+    "route": "/course",
+    "file": "src/pages/CoursePage.tsx"
+  },
+  "text": {
+    "philosophers-in-the-verse": "Philosophers in the Verse",
+    "a-philosophy-course-for-people-who": "A philosophy course for people who would rather argue in a hangar than a lecture hall.",
+    "how-it-works": "How it works",
+    "each-week-takes-one-claim-from": "Each week takes one claim from a classic of the Christian intellectual tradition, from the Church Fathers to Boethius, Aquinas and Locke. You read the passage, pick a question, and come ready to defend an answer. Then a small crew meets live inside Star Citizen and puts the claim to the test.",
+    "two-ways-to-join": "Two ways to join",
+    "this-term-personal-identity": "This term: Personal Identity",
+    "eight-weeks-on-what-a-person": "Eight weeks on what a person is and what makes you the same person over time. The full reading list is on the",
+    "href-tolle-lege": "/tolle-lege/",
+    "tolle-lege": "Tolle Lege",
+    "page": "page.",
+    "join-on-patreon": "Join on Patreon",
+    "mihlab-is-an-independent-fan-project": "MIHLab is an independent fan project, not affiliated with Cloud Imperium Games. Star Citizen is a trademark of Cloud Imperium Games."
+  },
+  "images": {
+    "shipHangar": "asset:assets/uploads/ship-hangar.jpg"
+  },
+  "data": {
+    "PATREON_URL": "https://www.patreon.com/cw/mihlab",
+    "tiers": [
+      {
+        "icon": "icon:BookOpen",
+        "name": "Reader",
+        "price": "$7 a month",
+        "description": "The weekly reading packet and every meeting recording."
+      },
+      {
+        "icon": "icon:Users",
+        "name": "Crew",
+        "price": "$25 a month",
+        "description": "Everything in Reader, plus a seat in the live Friday meeting at 3 PM Eastern (up to 8 per group) and the members' Discord."
+      }
+    ]
+  }
+}

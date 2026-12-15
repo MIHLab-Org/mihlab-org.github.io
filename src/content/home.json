@@ -1,0 +1,55 @@
+{
+  "_page": {
+    "title": "Home",
+    "route": "/",
+    "file": "src/pages/Index.tsx"
+  },
+  "text": {
+    "a-philosophical-laboratory-where-we-invite": "A philosophical laboratory where we invite the public into virtual worlds to explore questions of ethics, identity, and meaning.",
+    "to-research": "/research",
+    "learn-more": "LEARN MORE",
+    "philosophy-for-the-real-world": "Philosophy for the Real World",
+    "exploring-the-intersection-of-art-ethics": "Exploring the intersection of art, ethics, and human experience",
+    "what-we-share": "What We Share",
+    "links-to-papers-past-or-present": "Links to papers (past or present) on music, identity, games and ethics",
+    "reviews-of-games-with-interesting-approaches": "Reviews of games with interesting approaches to ethical play",
+    "reviews-of-books-on-games-music": "Reviews of books on games, music and identity",
+    "announcements-of-events-conferences-workshops-et": "Announcements of events (conferences, workshops etc.) related to art and identity",
+    "philosophers-in-the-verse": "Philosophers in the Verse",
+    "a-philosophy-course-for-people-who": "A philosophy course for people who would rather argue in a hangar than a lecture hall.",
+    "to-course": "/course",
+    "see-the-course": "See the course",
+    "join-us": "Join Us",
+    "we-are-always-looking-for-collaborators": "We are always looking for collaborators, researchers, and curious minds to explore these questions with us.",
+    "to-participate": "/participate",
+    "get-involved": "Get Involved"
+  },
+  "images": {
+    "heroSpaceStation": "asset:assets/uploads/mihlab-hero.jpg",
+    "futuristicCity": "asset:assets/uploads/472496.jpg"
+  },
+  "data": {
+    "researchAreas": [
+      {
+        "icon": "icon:Sparkles",
+        "title": "Ethical Reflection in Art",
+        "description": "Art's capacity to ignite ethical reflection on our deepest bonds—family, friendship, love—and the meaningful paths toward union with God."
+      },
+      {
+        "icon": "icon:Gamepad2",
+        "title": "Interactive Ethics",
+        "description": "How video games create moral dilemmas that force players to confront their values in ways traditional philosophy cannot."
+      },
+      {
+        "icon": "icon:Music",
+        "title": "Music & Moral Identity",
+        "description": "How artists use narrative to help listeners process emotions and imagine ethical commitments."
+      },
+      {
+        "icon": "icon:Palette",
+        "title": "Aesthetic Sentimentalism",
+        "description": "Bridging aesthetics and ethics to understand how beauty, emotion, and moral knowledge intertwine in popular art forms."
+      }
+    ]
+  }
+}

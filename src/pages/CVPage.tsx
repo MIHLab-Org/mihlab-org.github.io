@@ -1,4 +1,11 @@
 import { useState } from "react";
+import _C from '@/content/cv.json';
+import { hydrate, img } from '@/lib/content';
+const C: any = _C;
+const T: Record<string, string> = C.text;
+const ICONS: Record<string, any> = {  };
+
+
 
 /* ============================================================
    CVPage.tsx — Montaque Reynolds, PhD
@@ -13,8 +20,8 @@ import { useState } from "react";
    (or change PDF_HREF below).
    ============================================================ */
 
-const PDF_HREF = "/Montaque-Reynolds-CV.pdf";
-const LAST_UPDATED = "April 2025";
+const PDF_HREF = hydrate(C.data.PDF_HREF, ICONS);
+const LAST_UPDATED = hydrate(C.data.LAST_UPDATED, ICONS);
 
 type Entry = {
   year?: string;
@@ -39,379 +46,14 @@ type Section = {
    CV DATA
    ------------------------------------------------------------ */
 
-const AOS = ["Social and Moral Epistemology", "Philosophy of Mind"];
-const AOC = ["Ethics", "Meta-ethics", "Aesthetics"];
+const AOS = hydrate(C.data.AOS, ICONS);
+const AOC = hydrate(C.data.AOC, ICONS);
 
-const SECTIONS: Section[] = [
-  {
-    id: "education",
-    label: "Education",
-    groups: [
-      {
-        entries: [
-          {
-            year: "2024",
-            title: "Ph.D., Philosophy",
-            venue: "Saint Louis University, Saint Louis, MO",
-            notes: [
-              "Dissertation: Emotional Data and Spiritual Meaning — an analysis of the moral expression of sentiment in fiction.",
-              "Committee: Helen De Cruz, Dan Haybron, Scott Gelfand, Scott Ragland",
-            ],
-          },
-          {
-            year: "2017",
-            title: "M.A., Philosophy",
-            venue: "Oklahoma State University, Stillwater, OK",
-            notes: [
-              "Thesis: Evolution of Religious Belief and Naturalism — agency, character and adaptation in Christian belief.",
-              "Advisor: Eric Reitan",
-            ],
-          },
-          {
-            year: "2015",
-            title: "B.A., Philosophy",
-            venue: "Seattle Pacific University, Seattle, WA",
-          },
-        ],
-      },
-    ],
-  },
+const SECTIONS: Section[] = hydrate(C.data.SECTIONS, ICONS);
 
-  {
-    id: "publications",
-    label: "Publications",
-    groups: [
-      {
-        heading: "Peer-reviewed",
-        entries: [
-          {
-            year: "2024",
-            title:
-              "Adaptive Preferences: An Empirical Investigation of Feminist Perspectives",
-            venue: "Experiments in Moral and Political Philosophy",
-            notes: [
-              "With U. Chakrabarty, R. Feiertag, A.-M. McCallion, B. McNiff, J. Prinz, S. Shahi, M. Von Ziegesar, and A. Yamamoto.",
-            ],
-            href: "https://www.taylorfrancis.com/chapters/edit/10.4324/9781003301424-19/adaptive-preferences-urna-chakrabarty-romy-feiertag-anne-marie-mccallion-brian-mcniff-jesse-prinz-montaque-reynolds-sukhvinder-shahi-maya-von-ziegesar-angella-yamamoto",
-          },
-        ],
-      },
-      {
-        heading: "In progress",
-        entries: [
-          {
-            title: "Play and Meaning: An Epistemology of Emotional Testimony",
-            venue: "Vernon Press — under contract",
-          },
-          { title: "Social Agency and Other Epistemic Scaffolding" },
-          {
-            title:
-              "Deference and the Moral Properties of Imaginative Experience",
-          },
-          { title: "Well-Being and Moral Worth" },
-        ],
-      },
-    ],
-  },
+const SKILLS: { label: string; items: string }[] = hydrate(C.data.SKILLS, ICONS);
 
-  {
-    id: "talks",
-    label: "Talks & Presentations",
-    groups: [
-      {
-        heading: "International & national conferences",
-        entries: [
-          {
-            year: "2024",
-            title:
-              "Emotional Datum: The Moral Expressions of Sentiment in Narratives",
-            venue:
-              "American Society for Aesthetics, Rocky Mountain Division — Santa Fe, NM",
-          },
-          {
-            year: "2024",
-            title:
-              "Comments on Aliya Dewey’s “Rationalizing Behavior as Reasons Responsive”",
-            venue: "Central APA Meeting — New Orleans, LA",
-          },
-          {
-            year: "2023",
-            title:
-              "Love and Wonder in Country Music: Objective, not relative, authenticity and value",
-            venue:
-              "American Society for Aesthetics, Rocky Mountain Division — Santa Fe, NM",
-          },
-          {
-            year: "2022",
-            title: "Aesthetic Blame — commentary on Robbie Kubal",
-            venue:
-              "American Society for Aesthetics, Pacific Division — Berkeley, CA",
-          },
-          {
-            year: "2022",
-            title:
-              "Getting Things Right in Country Music: An account of meaning in country",
-            venue:
-              "American Society for Aesthetics, General Meeting — Montreal, QC",
-          },
-          {
-            year: "2022",
-            title: "Sensible Self-Censorship: TV Guide to Love and Friendship",
-            venue:
-              "American Society for Aesthetics, Rocky Mountain Division — Santa Fe, NM",
-          },
-          {
-            year: "2019",
-            title:
-              "Basically, You Are Justified: A knowledge-first account of religious belief",
-            venue:
-              "12th Annual LSU Graduate Philosophy Conference — Baton Rouge, LA",
-          },
-          {
-            year: "2018",
-            title:
-              "Plantinga’s Unique Naturalism as a Criticism of Evolutionary Reliabilism",
-            venue:
-              "Great Lakes Philosophy Conference, Siena Heights University — Adrian, MI",
-          },
-          {
-            year: "2017",
-            title:
-              "Convenience and Correspondence: Plantinga’s unique naturalism as a criticism of evolutionary reliabilism",
-            venue: "ECST XVII — Écully, France",
-          },
-          {
-            year: "2017",
-            title: "The Evolution of Religious Belief",
-            venue: "The Evolution of Religion II — Bernalillo, NM",
-          },
-        ],
-      },
-      {
-        heading: "Invited talks",
-        entries: [
-          {
-            year: "2023",
-            title: "Sentiment Analysis: Hip-Hop and Country Comparison",
-            venue: "Walter J. Ong Digital Humanities Center — webinar",
-          },
-          {
-            year: "2022",
-            title: "Introduction to Quanteda and Taylor Swift",
-            venue:
-              "Feminist X-Phi Lab, City University of New York — webinar",
-          },
-        ],
-      },
-      {
-        heading: "Posters",
-        entries: [
-          {
-            year: "2020",
-            title: "Conative Moral Testimony",
-            venue:
-              "26th Annual Graduate Research Symposium, Saint Louis University",
-          },
-        ],
-      },
-    ],
-  },
-
-  {
-    id: "teaching",
-    label: "Teaching",
-    groups: [
-      {
-        heading: "Full-time appointments",
-        entries: [
-          {
-            year: "2025–",
-            title: "Visiting Assistant Professor of Philosophy",
-            venue: "Stetson University, DeLand, FL",
-            notes: [
-              "Philosophy of Law · Aesthetics · Introduction to Philosophy · Logic",
-            ],
-          },
-          {
-            year: "2024",
-            title: "Instructor of Record",
-            venue: "Saint Louis University, Saint Louis, MO",
-            notes: [
-              "PHIL 1700 — The Examined Life: Ultimate Questions (2 sections)",
-            ],
-          },
-          {
-            year: "2023",
-            title: "Instructor of Record",
-            venue: "Saint Louis University, Saint Louis, MO",
-            notes: [
-              "PHIL 1700 — The Examined Life: Ultimate Questions (4 sections)",
-            ],
-          },
-          {
-            year: "2022",
-            title: "Instructor of Record",
-            venue: "Saint Louis University, Saint Louis, MO",
-            notes: ["PHIL 2050 — Ethics (online / asynchronous)"],
-          },
-          {
-            year: "2022",
-            title: "Graduate Teaching Assistant",
-            venue: "Saint Louis University, Saint Louis, MO",
-            notes: ["PHIL 2050 — Ethics (3 sections, online / asynchronous)"],
-          },
-          {
-            year: "2018–19",
-            title: "Graduate Teaching Assistant",
-            venue: "Saint Louis University, Saint Louis, MO",
-            notes: ["PHIL 1050 — Introduction to Philosophy: Self and Reality"],
-          },
-        ],
-      },
-      {
-        heading: "Other teaching",
-        entries: [
-          {
-            year: "2022",
-            title: "Natural Language Workshop for Philosophers",
-            venue:
-              "Walter J. Ong Digital Humanities Center — workshop series",
-          },
-        ],
-      },
-    ],
-  },
-
-  {
-    id: "service",
-    label: "Service to the Profession",
-    groups: [
-      {
-        entries: [
-          {
-            year: "2022",
-            title: "Panel on Country Music — organizer",
-            venue:
-              "American Society for Aesthetics, Portland, OR. With J. Dyck and E. Malone.",
-          },
-          {
-            year: "2022",
-            title: "The Problem of Evil — session",
-            venue:
-              "Saint Louis University PGSA. With C. Holland.",
-          },
-          {
-            year: "2021",
-            title: "Virtue and Wisdom — session",
-            venue: "Saint Louis University PGSA. With N. Sparks.",
-          },
-        ],
-      },
-    ],
-  },
-
-  {
-    id: "training",
-    label: "Workshops & Advanced Training",
-    collapsible: true,
-    groups: [
-      {
-        entries: [
-          {
-            year: "2023",
-            title: "Deep Learning for Humanists",
-            venue: "University of Victoria, BC — H. Kim",
-          },
-          {
-            year: "2023",
-            title: "Towards a Feminist X-Phi",
-            venue:
-              "The Philosophy Lab, CUNY Graduate Center — S. Brick & T. Zyglewicz",
-          },
-          {
-            year: "2022",
-            title: "Natural Language Processing",
-            venue: "Walter J. Ong Digital Humanities Center",
-          },
-          {
-            year: "2022",
-            title: "Expanding Access to the Digital Humanities in Saint Louis",
-            venue: "Saint Louis Digital Humanities Network — G. Carnes",
-          },
-          {
-            year: "2021",
-            title: "Corpus Linguistics and Experimental Philosophy",
-            venue:
-              "University of Zurich — M. Alfano, K. Reuter, J. Sytsma (three-day workshop)",
-          },
-          {
-            year: "2019",
-            title: "Topics in Ethics: Desire",
-            venue: "Washington University — A. Hazlett",
-          },
-          {
-            year: "2019",
-            title: "Agents and Agency",
-            venue: "Saint Louis University — K. Lindeman",
-          },
-          {
-            year: "2019",
-            title: "Genealogies of Morality",
-            venue: "Saint Louis University — H. De Cruz",
-          },
-          {
-            year: "2019",
-            title: "Modern Philosophy: Hume & Reid",
-            venue: "Saint Louis University — J. Greco",
-          },
-          {
-            year: "2019",
-            title: "Seminar in Political Philosophy: Political Morality",
-            venue: "Saint Louis University — D. Haybron",
-          },
-          {
-            year: "2019",
-            title: "Special Topics: Digital Humanities",
-            venue: "Saint Louis University — A. Park",
-          },
-          {
-            year: "2018",
-            title: "Issues in Epistemology",
-            venue: "Saint Louis University — J. Greco",
-          },
-          {
-            year: "2018",
-            title: "Advanced Logic",
-            venue: "Saint Louis University — J. Salerno",
-          },
-          {
-            year: "2018",
-            title: "Belief and the Doxastic Family",
-            venue: "Saint Louis University — J. Salerno & P. Engel",
-          },
-        ],
-      },
-    ],
-  },
-];
-
-const SKILLS: { label: string; items: string }[] = [
-  { label: "Programming", items: "R, Python" },
-  { label: "Infrastructure", items: "Git / GitHub" },
-  { label: "Data visualization", items: "R, Shiny, Tableau" },
-  { label: "Markup", items: "HTML" },
-  { label: "Methods", items: "OCR-based NLP, corpus linguistics" },
-  {
-    label: "Natural languages",
-    items: "English (native), Latin (reading), French (basic), Spanish (basic)",
-  },
-];
-
-const MEMBERSHIPS = [
-  "American Philosophical Association",
-  "American Society for Aesthetics",
-  "Saint Louis Digital Humanities",
-];
+const MEMBERSHIPS = hydrate(C.data.MEMBERSHIPS, ICONS);
 
 /* ------------------------------------------------------------
    Sentiment trace — the page's signature element.
@@ -511,58 +153,45 @@ export default function CVPage() {
       <header className="mihl-cv-hero">
         <SentimentTrace />
         <div className="mihl-cv-hero-inner">
-          <p className="mihl-cv-eyebrow">Curriculum Vitae</p>
-          <h1 className="mihl-cv-name">
-            Montaque <span className="mihl-cv-name-alt">Reynolds</span>
-            <span className="mihl-cv-degree">, Ph.D.</span>
+          <p className="mihl-cv-eyebrow">{T["curriculum-vitae"]}</p>
+          <h1 className="mihl-cv-name">{T["montaque"]}<span className="mihl-cv-name-alt">{T["reynolds"]}</span>
+            <span className="mihl-cv-degree">{T["ph-d"]}</span>
           </h1>
-          <p className="mihl-cv-role">
-            Visiting Assistant Professor of Philosophy · Stetson University
-          </p>
+          <p className="mihl-cv-role">{T["visiting-assistant-professor-of-philosophy-stets"]}</p>
 
           <dl className="mihl-cv-areas">
             <div>
-              <dt>Specialization</dt>
+              <dt>{T["specialization"]}</dt>
               <dd>{AOS.join(" · ")}</dd>
             </div>
             <div>
-              <dt>Competence</dt>
+              <dt>{T["competence"]}</dt>
               <dd>{AOC.join(" · ")}</dd>
             </div>
           </dl>
 
-          <nav className="mihl-cv-links" aria-label="Contact and profiles">
-            <a className="mihl-cv-btn mihl-cv-btn-primary" href={PDF_HREF} download>
-              Download CV (PDF)
-            </a>
-            <a className="mihl-cv-btn" href="/projects">
-              Projects
-            </a>
-            <a className="mihl-cv-btn" href="mailto:montaque@mihlab.org">
-              Email
-            </a>
+          <nav className="mihl-cv-links" aria-label={T["aria-label-contact-and-profiles"]}>
+            <a className="mihl-cv-btn mihl-cv-btn-primary" href={PDF_HREF} download>{T["download-cv-pdf"]}</a>
+            <a className="mihl-cv-btn" href={T["href-projects"]}>{T["projects"]}</a>
+            <a className="mihl-cv-btn" href={T["href-mailto-montaque-mihlab-org"]}>{T["email"]}</a>
             <a
               className="mihl-cv-btn"
-              href="https://www.linkedin.com/in/montaque-reynolds"
+              href={T["href-https-www-linkedin-com"]}
               target="_blank"
               rel="noreferrer"
-            >
-              LinkedIn
-            </a>
+            >{T["linkedin"]}</a>
             <a
               className="mihl-cv-btn"
-              href="https://mihlab.org/people"
+              href={T["href-https-mihlab-org-people"]}
               target="_blank"
               rel="noreferrer"
-            >
-              Personal site
-            </a>
+            >{T["personal-site"]}</a>
           </nav>
         </div>
       </header>
 
       <div className="mihl-cv-shell">
-        <aside className="mihl-cv-rail" aria-label="Sections">
+        <aside className="mihl-cv-rail" aria-label={T["aria-label-sections"]}>
           <ul>
             {SECTIONS.map((s) => (
               <li key={s.id}>
@@ -570,10 +199,10 @@ export default function CVPage() {
               </li>
             ))}
             <li>
-              <a href="#skills">Skills</a>
+              <a href={T["href-skills"]}>{T["skills"]}</a>
             </li>
           </ul>
-          <p className="mihl-cv-rail-meta">Updated {LAST_UPDATED}</p>
+          <p className="mihl-cv-rail-meta">{T["updated"]}{LAST_UPDATED}</p>
         </aside>
 
         <main className="mihl-cv-main">
@@ -606,7 +235,7 @@ export default function CVPage() {
                     aria-expanded={openTraining}
                   >
                     {openTraining
-                      ? "Hide advanced training"
+                      ? T["hide-advanced-training"]
                       : `Show ${section.groups[0].entries.length} workshops and seminars`}
                   </button>
                 )}
@@ -616,7 +245,7 @@ export default function CVPage() {
 
           <section className="mihl-cv-section" id="skills">
             <h2 className="mihl-cv-section-head">
-              <span>Skills</span>
+              <span>{T["skills-2"]}</span>
             </h2>
             <dl className="mihl-cv-skills">
               {SKILLS.map((s) => (
@@ -627,18 +256,14 @@ export default function CVPage() {
               ))}
             </dl>
 
-            <h3 className="mihl-cv-group-head mihl-cv-group-head-spaced">
-              Memberships
-            </h3>
+            <h3 className="mihl-cv-group-head mihl-cv-group-head-spaced">{T["memberships"]}</h3>
             <ul className="mihl-cv-memberships">
               {MEMBERSHIPS.map((m) => (
                 <li key={m}>{m}</li>
               ))}
             </ul>
 
-            <p className="mihl-cv-refs">
-              References available on request.
-            </p>
+            <p className="mihl-cv-refs">{T["references-available-on-request"]}</p>
           </section>
         </main>
       </div>

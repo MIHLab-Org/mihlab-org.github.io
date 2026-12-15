@@ -1,0 +1,28 @@
+{
+  "_page": {
+    "title": "Footer (every page)",
+    "route": "",
+    "file": "src/components/Footer.tsx"
+  },
+  "text": {
+    "mihlab": "MIHLab",
+    "the-moral-imagination-and-hope-laboratory": "The Moral Imagination and Hope Laboratory",
+    "philosophy-for-the-real-world": "Philosophy for the Real World",
+    "contact-us": "Contact Us",
+    "href-mailto-montaque-mihlab-org": "mailto:montaque@mihlab.org",
+    "montaque-mihlab-org": "montaque@mihlab.org",
+    "href-item": "#",
+    "href-https-github-com-mihlab-org": "https://github.com/MIHLab-Org",
+    "aria-label-mihlab-on-github": "MIHLab on GitHub",
+    "get-involved": "Get Involved",
+    "to-participate": "/participate",
+    "join-as-a-researcher": "Join as a researcher",
+    "to-participate-2": "/participate",
+    "collaborate-with-us": "Collaborate with us",
+    "to-participate-3": "/participate",
+    "participate-in-research": "Participate in research",
+    "the-moral-imagination-and-hope-laboratory-2": " The Moral Imagination and Hope Laboratory. All rights reserved."
+  },
+  "images": {},
+  "data": {}
+}

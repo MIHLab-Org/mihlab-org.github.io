@@ -21,6 +21,13 @@
 import { useEffect } from 'react';
 import { useLocation } from 'react-router';
 import { PROJECTS, LAST_UPDATED, type Project } from '@/data/projects';
+import _C from '@/content/projects-page.json';
+import { hydrate, img } from '@/lib/content';
+const C: any = _C;
+const T: Record<string, string> = C.text;
+const ICONS: Record<string, any> = {  };
+
+
 
 /* ------------------------------------------------------------
    Helpers
@@ -30,7 +37,7 @@ const IS_DEV = import.meta.env.DEV;
 
 function Draft({ label }: { label: string }) {
   if (!IS_DEV) return null;
-  return <p className="mihl-pj-draft">Draft: add {label}</p>;
+  return <p className="mihl-pj-draft">{T["draft-add"]}{label}</p>;
 }
 
 function Video({ src, caption }: { src: string; caption?: string }) {
@@ -55,11 +62,7 @@ function Video({ src, caption }: { src: string; caption?: string }) {
   );
 }
 
-const WWH: { key: "why" | "what" | "how"; label: string }[] = [
-  { key: "why", label: "Why" },
-  { key: "what", label: "What" },
-  { key: "how", label: "How" },
-];
+const WWH: { key: "why" | "what" | "how"; label: string }[] = hydrate(C.data.WWH, ICONS);
 
 function ProjectSection({ p, index }: { p: Project; index: number }) {
   const hasAnyWWH = WWH.some(({ key }) => p[key]);
@@ -78,7 +81,7 @@ function ProjectSection({ p, index }: { p: Project; index: number }) {
             </li>
             {p.role && <li>{p.role}</li>}
             {p.year && <li>{p.year}</li>}
-            {p.collaborators && <li>With {p.collaborators}</li>}
+            {p.collaborators && <li>{T["with"]}{p.collaborators}</li>}
           </ul>
         </div>
       </header>
@@ -148,30 +151,21 @@ export default function ProjectsPage() {
 
       <header className="mihl-pj-hero">
         <div className="mihl-pj-hero-inner">
-          <p className="mihl-pj-eyebrow">Projects</p>
-          <h1 className="mihl-pj-name">
-            Montaque <span className="mihl-pj-name-alt">Reynolds</span>
+          <p className="mihl-pj-eyebrow">{T["projects"]}</p>
+          <h1 className="mihl-pj-name">{T["montaque"]}<span className="mihl-pj-name-alt">{T["reynolds"]}</span>
           </h1>
-          <p className="mihl-pj-role">
-            Things I am building, have built, or am part of.
-          </p>
+          <p className="mihl-pj-role">{T["things-i-am-building-have-built"]}</p>
 
-          <nav className="mihl-pj-hero-links" aria-label="Related pages">
-            <a className="mihl-pj-btn" href="/cv">
-              Curriculum Vitae
-            </a>
-            <a className="mihl-pj-btn" href="/people">
-              People
-            </a>
-            <a className="mihl-pj-btn" href="mailto:montaque@mihlab.org">
-              Email
-            </a>
+          <nav className="mihl-pj-hero-links" aria-label={T["aria-label-related-pages"]}>
+            <a className="mihl-pj-btn" href={T["href-cv"]}>{T["curriculum-vitae"]}</a>
+            <a className="mihl-pj-btn" href={T["href-people"]}>{T["people"]}</a>
+            <a className="mihl-pj-btn" href={T["href-mailto-montaque-mihlab-org"]}>{T["email"]}</a>
           </nav>
         </div>
       </header>
 
       <div className="mihl-pj-shell">
-        <aside className="mihl-pj-rail" aria-label="Projects">
+        <aside className="mihl-pj-rail" aria-label={T["aria-label-projects"]}>
           <ul>
             {PROJECTS.map((p) => (
               <li key={p.id}>
@@ -179,7 +173,7 @@ export default function ProjectsPage() {
               </li>
             ))}
           </ul>
-          <p className="mihl-pj-rail-meta">Updated {LAST_UPDATED}</p>
+          <p className="mihl-pj-rail-meta">{T["updated"]}{LAST_UPDATED}</p>
         </aside>
 
         <main className="mihl-pj-main">

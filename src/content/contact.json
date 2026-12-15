@@ -1,0 +1,45 @@
+{
+  "_page": {
+    "title": "Contact",
+    "route": "/contact",
+    "file": "src/pages/Contact.tsx"
+  },
+  "text": {
+    "contact": "Contact",
+    "get-in-touch-with-the-mihlab": "Get in touch with the MIHLab team",
+    "get-in-touch": "Get in Touch",
+    "email": "Email",
+    "href-mailto-montaque-mihlab-org": "mailto:montaque@mihlab.org",
+    "montaque-mihlab-org": "montaque@mihlab.org",
+    "discord": "Discord",
+    "join-our-community-for-discussions": "Join our community for discussions",
+    "location": "Location",
+    "virtual-lab-with-global-collaborators": "Virtual lab with global collaborators",
+    "follow-us": "Follow Us",
+    "href-item": "#",
+    "href-https-github-com-mihlab-org": "https://github.com/MIHLab-Org",
+    "aria-label-mihlab-on-github": "MIHLab on GitHub",
+    "send-a-message": "Send a Message",
+    "name": "Name",
+    "placeholder-your-name": "Your name",
+    "email-2": "Email",
+    "placeholder-your-email-com": "your@email.com",
+    "subject": "Subject",
+    "select-a-topic": "Select a topic",
+    "research-collaboration": "Research Collaboration",
+    "join-the-lab": "Join the Lab",
+    "research-participation": "Research Participation",
+    "media-inquiry": "Media Inquiry",
+    "other": "Other",
+    "message": "Message",
+    "placeholder-tell-us-about-your": "Tell us about your interest in MIHLab...",
+    "send-message": "Send Message",
+    "form-sent": "Thanks. Your message reached the MIHLab team, and we'll write back soon."
+  },
+  "images": {
+    "earthOrbit": "asset:assets/uploads/earth-orbit.jpg"
+  },
+  "data": {
+    "HUB_URL": "https://hub.mihlab.org"
+  }
+}

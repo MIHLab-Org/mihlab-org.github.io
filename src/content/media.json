@@ -1,0 +1,42 @@
+{
+  "_page": {
+    "title": "Media",
+    "route": "/media",
+    "file": "src/pages/Media.tsx"
+  },
+  "text": {
+    "the-experience-machine": "The Experience Machine",
+    "the-experience-machine-is-a-game": "The Experience Machine is a game about thinking well. You walk through a forest with Socrates and meet philosophers who won't hand you answers; they press your questions until you can see them more clearly. The first conversation is drawn from Plato's",
+    "phaedrus": "Phaedrus",
+    "which-we-read-as-an-argument": ", which we read as an argument that reason does its best work when love moves it: philosophy grows out of passion and out of lasting friendships, and it is meant to shape how we see everything, not only what we study. From there the map opens onto metaphysics, knowledge, mind and value, laid out the way philosophers organize the field. A project of the Moral Imagination and Hope Laboratory.",
+    "title-the-experience-machine": "The Experience Machine",
+    "step-into-the-woods": "Step into the woods",
+    "a-path-a-house-and-the": "A path, a house, and the thinkers who live there. The experience loads right here.",
+    "enter-the-experience-machine": "Enter the Experience Machine ",
+    "click-inside-to-look-around-wasd": "Click inside to look around · WASD to move · arrow keys to turn · E to talk · F to continue the conversation",
+    "full-screen": "Full screen",
+    "href-play": "/play/",
+    "open-in-a-new-tab": "Open in a new tab",
+    "projects": "Projects",
+    "the-experience-machine-is-one-piece": "The Experience Machine is one piece of a larger body of work. Here is the rest of what MIHLab is building and taking part in.",
+    "read-more": "Read more ",
+    "full-write-ups-why-what-and-how": "Full write-ups (why, what and how) are on the",
+    "to-projects": "/projects",
+    "projects-page": "projects page",
+    "why-this-is-asking-for-your": "Why this is asking for your support",
+    "the-experience-machine-grew-out-of": "The Experience Machine grew out of a simple idea: that the best way to learn to think philosophically isn't to be lectured at, but to be dropped inside a living question and given good company to think alongside. We first tried this by teaching philosophy through games — building courses around virtual worlds — and the response convinced us it was worth doing for real.",
+    "we-have-not-been-able-to": "We have not been able to fund that work through the usual routes. Rather than wait, we're opening it directly to the people it's for. A tip here is really a way of saying",
+    "keep-building-this": " keep building this",
+    "tips-go-to-the-lab-developing": ". Tips go to the lab: developing the curriculum behind the Experience Machine, and funding the community philosophy projects MIHLab exists to run.",
+    "the-experience-machine-is-free-to": "The Experience Machine is free to play. If it's worth something to you, the rest is up to you.",
+    "leave-a-tip": "Leave a tip",
+    "any-amount-helps-keep-the-experience": "Any amount helps keep the Experience Machine growing. There are no tiers and nothing is locked; everyone gets the whole game.",
+    "leave-a-tip-2": " Leave a tip",
+    "tip-link-coming-soon": " Tip link coming soon",
+    "questions-or-another-way-to-help": "Questions or another way to help? Email",
+    "href-mailto-montaque-mihlab-org": "mailto:montaque@mihlab.org",
+    "montaque-mihlab-org": "montaque@mihlab.org"
+  },
+  "images": {},
+  "data": {}
+}
