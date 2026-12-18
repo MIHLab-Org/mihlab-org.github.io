@@ -60,7 +60,7 @@
         "how": "In each encounter the party votes on how to respond to a scene, debates, and rolls a d20 to see whether the reasoning holds. Lore cards then explain the theory behind each choice and its strongest objection. The motto is to understand the argument before you challenge the thinker. It runs in any browser with no account needed: one player creates a room and shares the code.",
         "links": [
           {
-            "label": "Play the quest",
+            "label": "Play the multiplayer quest",
             "href": "/quest/"
           }
         ]
